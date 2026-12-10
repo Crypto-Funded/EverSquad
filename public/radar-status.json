@@ -1,20 +1,15 @@
 {
-  "updatedAt": "2026-12-10T19:00:17.723Z",
+  "updatedAt": "2026-12-10T20:58:37.376Z",
   "agents": {
     "pollinations-text": {
       "id": "pollinations-text",
       "name": "Pollinations Text",
       "domain": "writing",
       "status": "online",
-      "latencyMs": 402,
+      "latencyMs": 399,
       "uptimeScore": 100,
-      "lastChecked": "2026-12-10T19:00:17.723Z",
+      "lastChecked": "2026-12-10T20:58:37.376Z",
       "history": [
-        {
-          "time": "2026-12-09T00:52:44.588Z",
-          "status": "online",
-          "latencyMs": 347
-        },
         {
           "time": "2026-12-09T02:14:54.820Z",
           "status": "online",
@@ -129,6 +124,11 @@
           "time": "2026-12-10T19:00:17.723Z",
           "status": "online",
           "latencyMs": 402
+        },
+        {
+          "time": "2026-12-10T20:58:37.376Z",
+          "status": "online",
+          "latencyMs": 399
         }
       ]
     },
@@ -137,15 +137,10 @@
       "name": "Pollinations Coder",
       "domain": "code",
       "status": "online",
-      "latencyMs": 218,
+      "latencyMs": 247,
       "uptimeScore": 100,
-      "lastChecked": "2026-12-10T19:00:17.723Z",
+      "lastChecked": "2026-12-10T20:58:37.376Z",
       "history": [
-        {
-          "time": "2026-12-09T00:52:44.588Z",
-          "status": "online",
-          "latencyMs": 254
-        },
         {
           "time": "2026-12-09T02:14:54.820Z",
           "status": "online",
@@ -260,6 +255,11 @@
           "time": "2026-12-10T19:00:17.723Z",
           "status": "online",
           "latencyMs": 218
+        },
+        {
+          "time": "2026-12-10T20:58:37.376Z",
+          "status": "online",
+          "latencyMs": 247
         }
       ]
     },
@@ -268,15 +268,10 @@
       "name": "Pollinations Flux",
       "domain": "design",
       "status": "online",
-      "latencyMs": 823,
+      "latencyMs": 714,
       "uptimeScore": 100,
-      "lastChecked": "2026-12-10T19:00:17.723Z",
+      "lastChecked": "2026-12-10T20:58:37.376Z",
       "history": [
-        {
-          "time": "2026-12-09T00:52:44.588Z",
-          "status": "online",
-          "latencyMs": 795
-        },
         {
           "time": "2026-12-09T02:14:54.820Z",
           "status": "online",
@@ -391,6 +386,11 @@
           "time": "2026-12-10T19:00:17.723Z",
           "status": "online",
           "latencyMs": 823
+        },
+        {
+          "time": "2026-12-10T20:58:37.376Z",
+          "status": "online",
+          "latencyMs": 714
         }
       ]
     },
@@ -399,15 +399,10 @@
       "name": "Pollinations Strategist",
       "domain": "marketing",
       "status": "online",
-      "latencyMs": 206,
+      "latencyMs": 172,
       "uptimeScore": 100,
-      "lastChecked": "2026-12-10T19:00:17.723Z",
+      "lastChecked": "2026-12-10T20:58:37.376Z",
       "history": [
-        {
-          "time": "2026-12-09T00:52:44.588Z",
-          "status": "online",
-          "latencyMs": 232
-        },
         {
           "time": "2026-12-09T02:14:54.820Z",
           "status": "online",
@@ -522,6 +517,11 @@
           "time": "2026-12-10T19:00:17.723Z",
           "status": "online",
           "latencyMs": 206
+        },
+        {
+          "time": "2026-12-10T20:58:37.376Z",
+          "status": "online",
+          "latencyMs": 172
         }
       ]
     },
@@ -530,15 +530,10 @@
       "name": "Pollinations Analyst",
       "domain": "data",
       "status": "online",
-      "latencyMs": 216,
+      "latencyMs": 169,
       "uptimeScore": 100,
-      "lastChecked": "2026-12-10T19:00:17.723Z",
+      "lastChecked": "2026-12-10T20:58:37.376Z",
       "history": [
-        {
-          "time": "2026-12-09T00:52:44.588Z",
-          "status": "online",
-          "latencyMs": 221
-        },
         {
           "time": "2026-12-09T02:14:54.820Z",
           "status": "online",
@@ -653,6 +648,11 @@
           "time": "2026-12-10T19:00:17.723Z",
           "status": "online",
           "latencyMs": 216
+        },
+        {
+          "time": "2026-12-10T20:58:37.376Z",
+          "status": "online",
+          "latencyMs": 169
         }
       ]
     },
@@ -661,15 +661,10 @@
       "name": "OpenRouter Free Models",
       "domain": "code",
       "status": "online",
-      "latencyMs": 121,
+      "latencyMs": 44,
       "uptimeScore": 100,
-      "lastChecked": "2026-12-10T19:00:17.723Z",
+      "lastChecked": "2026-12-10T20:58:37.376Z",
       "history": [
-        {
-          "time": "2026-12-09T00:52:44.588Z",
-          "status": "online",
-          "latencyMs": 72
-        },
         {
           "time": "2026-12-09T02:14:54.820Z",
           "status": "online",
@@ -784,6 +779,11 @@
           "time": "2026-12-10T19:00:17.723Z",
           "status": "online",
           "latencyMs": 121
+        },
+        {
+          "time": "2026-12-10T20:58:37.376Z",
+          "status": "online",
+          "latencyMs": 44
         }
       ]
     },
@@ -792,15 +792,10 @@
       "name": "Groq Ultra-Fast Tier",
       "domain": "data",
       "status": "online",
-      "latencyMs": 103,
+      "latencyMs": 132,
       "uptimeScore": 100,
-      "lastChecked": "2026-12-10T19:00:17.723Z",
+      "lastChecked": "2026-12-10T20:58:37.376Z",
       "history": [
-        {
-          "time": "2026-12-09T00:52:44.588Z",
-          "status": "online",
-          "latencyMs": 166
-        },
         {
           "time": "2026-12-09T02:14:54.820Z",
           "status": "online",
@@ -915,6 +910,11 @@
           "time": "2026-12-10T19:00:17.723Z",
           "status": "online",
           "latencyMs": 103
+        },
+        {
+          "time": "2026-12-10T20:58:37.376Z",
+          "status": "online",
+          "latencyMs": 132
         }
       ]
     },
@@ -923,15 +923,10 @@
       "name": "HF Public Inference",
       "domain": "marketing",
       "status": "online",
-      "latencyMs": 43,
+      "latencyMs": 49,
       "uptimeScore": 100,
-      "lastChecked": "2026-12-10T19:00:17.723Z",
+      "lastChecked": "2026-12-10T20:58:37.376Z",
       "history": [
-        {
-          "time": "2026-12-09T00:52:44.588Z",
-          "status": "online",
-          "latencyMs": 93
-        },
         {
           "time": "2026-12-09T02:14:54.820Z",
           "status": "online",
@@ -1046,6 +1041,11 @@
           "time": "2026-12-10T19:00:17.723Z",
           "status": "online",
           "latencyMs": 43
+        },
+        {
+          "time": "2026-12-10T20:58:37.376Z",
+          "status": "online",
+          "latencyMs": 49
         }
       ]
     },
@@ -1056,13 +1056,8 @@
       "status": "online",
       "latencyMs": 5,
       "uptimeScore": 100,
-      "lastChecked": "2026-12-10T19:00:17.723Z",
+      "lastChecked": "2026-12-10T20:58:37.376Z",
       "history": [
-        {
-          "time": "2026-12-09T00:52:44.588Z",
-          "status": "online",
-          "latencyMs": 5
-        },
         {
           "time": "2026-12-09T02:14:54.820Z",
           "status": "online",
@@ -1175,6 +1170,11 @@
         },
         {
           "time": "2026-12-10T19:00:17.723Z",
+          "status": "online",
+          "latencyMs": 5
+        },
+        {
+          "time": "2026-12-10T20:58:37.376Z",
           "status": "online",
           "latencyMs": 5
         }
@@ -1187,13 +1187,8 @@
       "status": "online",
       "latencyMs": 5,
       "uptimeScore": 100,
-      "lastChecked": "2026-12-10T19:00:17.723Z",
+      "lastChecked": "2026-12-10T20:58:37.376Z",
       "history": [
-        {
-          "time": "2026-12-09T00:52:44.588Z",
-          "status": "online",
-          "latencyMs": 5
-        },
         {
           "time": "2026-12-09T02:14:54.820Z",
           "status": "online",
@@ -1306,6 +1301,11 @@
         },
         {
           "time": "2026-12-10T19:00:17.723Z",
+          "status": "online",
+          "latencyMs": 5
+        },
+        {
+          "time": "2026-12-10T20:58:37.376Z",
           "status": "online",
           "latencyMs": 5
         }
